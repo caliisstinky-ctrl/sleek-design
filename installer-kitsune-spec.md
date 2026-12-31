@@ -225,3 +225,26 @@ Figma MCP Starter limit still hit — frames below are spec-ready to insert
   Version cell shows old → new, primary button reads Update/Reinstall/
   Downgrade, phase "updating…", success "✓ Updated …", queue button
   "Review & update". Same-version no longer mislabeled Update.
+
+## v3.5.1 update-kind + dedupe (Dec 30 2026)
+Figma MCP Starter limit re-checked Dec 30 (connector connected,
+get_metadata on Sleek Design System still returns the limit error) —
+frames remain spec-ready; code implements this section now.
+- Kind logic: versionCode decides when codes differ; equal code falls
+  back to semantic version-name compare (name-newer = Update,
+  name-older = Downgrade label but Android-allowed, same/unparseable
+  = Reinstall). Pure helper VersionCompare + 37 unit checks.
+- Sheet hierarchy, top to bottom, each fact once: header (icon, name,
+  package, ⋮) → ONE kind banner ("✦ Update • 1.2 → 1.3 • same version
+  code (100)" / "✦ Reinstall • 3.5.1 (351) • already installed") →
+  one 12pt muted data note → file name (not full URI) → metadata grid
+  Version(new)/Size/Minimum-target SDK/Parts, nested radius 20 →
+  safety → warning ONLY for signature/code-downgrade/high-risk (never
+  same-version) → permissions count → splits → authorizer → options →
+  details → actions. Phase line hidden until installing.
+- Home: Ready subtitle = authorizer • free storage (queued count only
+  in stat cell); one merged note under Install card.
+- Queue: kind summary non-zero only; card = title, package • size •
+  file, colored kind line, signature line, parts, actions.
+- History: no Copy/Clear when empty. Settings Authorizer: no repeated
+  explanation paragraph.

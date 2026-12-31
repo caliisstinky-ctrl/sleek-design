@@ -2,7 +2,7 @@
 
 Researched 2026-12-30. No purchases made. Prices/licenses as listed on publisher/Community pages at research time — re-check before any buy. Free Figma Community files are generally CC BY 4.0 (commercial use allowed, credit creator) unless the file says otherwise.
 
-House direction (Cali, Dec 30): dark UI always, most-liked dark kits, glass+dark, Kitsune-style pink-violet labeled **Sleek** (never "Kitsune" text in UI), exact Sleek theme for Installer + Magisk, cleaner-Gmail for Mail, Gboard-clone for Board. Design in Figma first, screenshot to Cali, then implement.
+House direction (User, Dec 30): dark UI always, most-liked dark kits, glass+dark, Kitsune-style pink-violet labeled **Sleek** (never "Kitsune" text in UI), exact Sleek theme for Installer + Magisk, cleaner-Gmail for Mail, Gboard-clone for Board. Design in Figma first, screenshot to User, then implement.
 
 ## Ranked master picks
 
@@ -11,10 +11,10 @@ House direction (Cali, Dec 30): dark UI always, most-liked dark kits, glass+dark
 | 1 | Material 3 Design Kit (Google) | Free | CC BY 4.0 | Android base, M3 Expressive components, Theme Builder seed color → Sleek pink/violet scheme, Compose mapping. Already enabled in Sleek Design System file. |
 | 2 | iOS/iPadOS 26 UI Kit (Apple) + Liquid Glass community kit | Free | Apple EULA (official); CC BY 4.0 (community) | Liquid Glass = the glass reference: floating pill nav, blurred bars, dark materials. Steal the material recipe, not Apple branding. |
 | 3 | MHT Anime Streaming UI Kit | Free | CC BY 4.0 | Closest verified anime dark kit: deep indigo aura, 20px card radius, premium dark screens. Mood reference for Sleek theme. |
-| 4 | Untitled UI | Free tier / PRO Solo $129–149 one-time | Single-user commercial | Most-liked general system; dark mode + variables are PRO-only. Free tier useful for components; don't buy without Cali go-ahead. |
+| 4 | Untitled UI | Free tier / PRO Solo $129–149 one-time | Single-user commercial | Most-liked general system; dark mode + variables are PRO-only. Free tier useful for components; don't buy without User go-ahead. |
 | 5 | Obra shadcn/ui Community | Free / Pro $349 | CC BY 4.0 (Community) | Clean token structure for web surfaces (Mail web, image host). Free edition light-only/Nova; dark in Pro. |
 | 6 | RED / Xiaohongshu | No official free kit; Gumroad kit $19 | Paid kit commercial; tokens public | Lesson only: single saturated accent (#FF2442 → our pink), generous radius, content-first restraint. Don't buy; apply principle. |
-| 7 | UI8 dark mobile kits | ~$25–99 each / All Access pass | UI8 license | Cali likes UI8 dark templates. Inspiration/preview only unless he picks one to buy. |
+| 7 | UI8 dark mobile kits | ~$25–99 each / All Access pass | UI8 license | User likes UI8 dark templates. Inspiration/preview only unless he picks one to buy. |
 | 8 | Simple Design System (Figma) | Free | CC BY 4.0 | Small neutral starter, already enabled. Fallback components. |
 
 ## Verified kits
@@ -55,7 +55,7 @@ House direction (Cali, Dec 30): dark UI always, most-liked dark kits, glass+dark
 ### Untitled UI
 - Free: 2,000+ variants, basic styles, 1 user commercial. PRO Solo $129 sale / $149 list one-time: variables, dark mode, 10,000+ variants, 420+ examples.
 - Link: https://www.untitledui.com/pricing
-- Sleek use: settings/dropdown/list patterns for Mail. Free tier first; PRO only if Cali approves spend.
+- Sleek use: settings/dropdown/list patterns for Mail. Free tier first; PRO only if User approves spend.
 
 ### Obra shadcn/ui Kit Community Edition
 - Free, CC BY 4.0, 50k+ duplicates. Core components, Nova style, light only in free; dark + all styles in Pro ($349).
@@ -69,7 +69,7 @@ House direction (Cali, Dec 30): dark UI always, most-liked dark kits, glass+dark
 
 ### UI8 dark mobile kits (paid, inspiration)
 - Examples verified: Rebound dark kit $38 https://ui8.net/somehowstudio/products/rebound--quit-habit-mobile-ui-kit ; Crypto Whale dark $39 https://ui8.net/uimonster/products/crypto-whale-mobile-app-ui-kit-dark-mode ; FinePay dark/light $35 https://www.ui8.net/adom/products/mobile-banking-app---finepay
-- Sleek use: Cali's liked dark-template look. Preview screenshots for mood; buy only a specific kit he picks.
+- Sleek use: User's liked dark-template look. Preview screenshots for mood; buy only a specific kit he picks.
 
 ### Gmail-style references (Mail)
 - Gmail Dashboard Dark redesign, Gumroad $0+: https://smartpixelstudio24.gumroad.com/l/GmailDashboardUI — three-panel dark email layout reference.
@@ -90,7 +90,7 @@ House direction (Cali, Dec 30): dark UI always, most-liked dark kits, glass+dark
 4. RED principle (pink single accent)
 
 ### Sleek Installer
-1. Same exact Sleek theme as Magisk (Cali rule)
+1. Same exact Sleek theme as Magisk (User rule)
 2. M3 Expressive dialogs/sheets (single centered install box)
 3. Liquid Glass material for install sheet
 
@@ -101,7 +101,7 @@ House direction (Cali, Dec 30): dark UI always, most-liked dark kits, glass+dark
 4. Obra shadcn tokens for web version
 
 ### SleekBoard
-1. Gboard layout clone (Cali rule) + M3 Expressive key shapes
+1. Gboard layout clone (User rule) + M3 Expressive key shapes
 2. Sleek dark glass coloring, key-press animations kept
 3. Liquid Glass toolbar strip
 
@@ -112,7 +112,7 @@ House direction (Cali, Dec 30): dark UI always, most-liked dark kits, glass+dark
 4. RED masonry restraint for app drawer/feed surfaces
 
 ## Rules
-- Free first. Paid kits (Untitled PRO, UI8, RedNote, SuperDuperUI) need Cali explicit go-ahead + price named first.
+- Free first. Paid kits (Untitled PRO, UI8, RedNote, SuperDuperUI) need User explicit go-ahead + price named first.
 - Credit CC BY creators in project docs when components are adapted.
 - Apple/Google/Gmail kits are structure/material reference; Sleek branding/art stays original, label theme "Sleek" only.
 - Figma Starter MCP limit hit Dec 30 — batch edits, screenshot once per screen.

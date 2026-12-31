@@ -2,7 +2,7 @@
 
 Status: spec-first (Figma MCP rate-limited Dec 30, 2026). Build these frames
 in the Sleek Design System file when the limit resets, screenshot, get
-Cali's pick, then match code to frame. Visual style: Sleek dark glass.
+User's pick, then match code to frame. Visual style: Sleek dark glass.
 All user-facing labels say **Sleek**.
 
 ## Tokens (exact)
@@ -29,7 +29,7 @@ All user-facing labels say **Sleek**.
 
 ## SleekBoard frames
 
-Direction (Cali, Dec 30): Gboard-style keyboard clone in Sleek coloring.
+Direction (User, Dec 30): Gboard-style keyboard clone in Sleek coloring.
 Original code and art only — feature-list inspiration from public Gboard
 patch lists, no Google assets/code, no patch code.
 
@@ -93,7 +93,7 @@ Added in v0.17.1:
 Gated / not feasible honestly:
 - AI writing tools, grammar checker, translate, OCR/scan text, GIF and
   sticker search, emoji kitchen: need cloud services/assets; SleekBoard
-  has no INTERNET permission and stays that way unless Cali says so.
+  has no INTERNET permission and stays that way unless User says so.
 - Advanced voice typing (streaming, auto-punctuation model): system
   recognizer only; punctuation cleanup is local heuristics.
 - Web clipboard / FTP server / LAN sync: possible later as opt-in module,
@@ -123,7 +123,7 @@ Gated / not feasible honestly:
 
 ## Sleek Launcher frames
 
-Direction: dark glass, grid-glass + text A–Z concepts Cali liked,
+Direction: dark glass, grid-glass + text A–Z concepts User liked,
 long-press home menu, per-element customization. Original implementation.
 
 ### L1 · Home
@@ -159,7 +159,7 @@ Frame 412×915.
 1. Tokens + components page: add Sleek keycap, suggestion pill, glass
    card, gradient button components.
 2. Frames B1, B2 (4 states), B3, L1, L2, L3 at sizes above.
-3. Screenshot each, send Cali, wait for pick before code changes
+3. Screenshot each, send User, wait for pick before code changes
    beyond v0.17.1.
 4. Rename pass: every user-facing label reads Sleek; visual style
    unchanged.

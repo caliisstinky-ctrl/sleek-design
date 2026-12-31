@@ -1,7 +1,7 @@
 # Sleek Mail — Gmail-style cleaner redesign spec (v0.4.2)
 
 Figma MCP is Starter rate-limited, so this spec + `mail-gmail-mock.png` (labeled MOCK)
-stand in for the Figma frames. Cali's direction: mostly cleaner Gmail, Sleek dark
+stand in for the Figma frames. User's direction: mostly cleaner Gmail, Sleek dark
 glass coloring, user-facing label is **Sleek** only (no other theme name in the UI).
 Original code, Gmail interaction patterns only — no Gmail assets/branding copied.
 
@@ -128,5 +128,5 @@ Copy this pattern into other Sleek apps (Installer, Magisk, Launcher, …):
 ## Backend contract (unchanged)
 Login / accounts / messages / message / action / send / outbox APIs untouched.
 Mail data, secrets, Stalwart, Resend key: not modified by this redesign.
-Deploy = replace `/opt/sleek-mail-ui/index.html` only, with timestamped backup,
-then verify `https://mail.example.com/mail/` 200 + `/mail/api/health` ok.
+Deploy = replace `./index.html` only, with timestamped backup,
+then verify `https://example.com/mail/` 200 + `/mail/api/health` ok.
