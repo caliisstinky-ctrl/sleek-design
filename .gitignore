@@ -1,0 +1,30 @@
+# Build output / binaries
+build/
+out/
+dist/
+*.apk
+*.aab
+*.zip
+*.tar.gz
+*.gpg
+__pycache__/
+*.pyc
+
+# Signing / keys / secrets — never commit
+*.keystore
+*.jks
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+*passphrase*
+*secret*
+*credential*
+crave.conf
+backups/
+
+# OS / editor
+.DS_Store
+.idea/
+*.swp
